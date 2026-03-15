@@ -63,13 +63,13 @@ export default function InteractButton() {
   // if (!isAuthenticated || game === undefined) {
   //   return (
   //     <SignInButton>
-  //       <Button imgUrl={interactImg}>Interact</Button>
+  //       <Button imgUrl={interactImg}>Interagir</Button>
   //     </SignInButton>
   //   );
   // }
   return (
     <Button imgUrl={interactImg} onClick={joinOrLeaveGame}>
-      {isPlaying ? 'Leave' : 'Interact'}
+      {isPlaying ? 'Sair' : 'Interagir'}
     </Button>
   );
 }
